@@ -16,7 +16,7 @@ Em uma granja de ovos caipiras, o controle do dia a dia costuma ficar espalhado 
 
 Desenvolver um **ERP web** simples de usar, que centralize em um só lugar todas as etapas da produção:
 
-- registrar a **coleta** dos ovos direto do galpão, pelo celular;
+- registrar a **coleta** dos ovos direto do galpão, pelo tablet;
 - acompanhar a **postura** de cada lote e comparar com a curva esperada da linhagem;
 - controlar **mortalidade, peso, vacinas e checklist de bem-estar** das aves;
 - organizar o **beneficiamento** (conferência, embalagem e estoque);
@@ -30,7 +30,7 @@ O projeto foi construído em conjunto por **três grupos**, cada um responsável
 
 | Parte | Responsáveis |
 |---|---|
-| **Área das colaboradoras:** coleta, mortalidade e checklist pelo celular | Grupo B |
+| **Área das colaboradoras:** coleta, mortalidade e checklist pelo tablet | Grupo B |
 | **Granja:** lotes, produção diária, postura, peso, vacinas e saída de ovos | Grupo A |
 | **Integração com o Google Sheets:** a planilha como banco de dados, ligada pelo Google Apps Script (a ideia original do projeto) | Grupos A e C |
 | **Design, demais módulos e integração geral:** identidade visual e interface, **ideia e criação do dashboard (painel) e dos alertas**, beneficiamento, pedidos e romaneio, relatórios e cadastros, além de **juntar as partes dos grupos em um único sistema** | Grupo C (grupo da Franciele) |
@@ -39,14 +39,14 @@ O projeto foi construído em conjunto por **três grupos**, cada um responsável
 
 ## Funcionalidades
 
-- **Três perfis de acesso:** administração (vê tudo), granja e beneficiamento, e colaboradoras da coleta (tela feita para celular).
+- **Três perfis de acesso:** administração (vê tudo), granja e beneficiamento, e colaboradoras da coleta (tela feita para tablet).
 - **Lote da coleta:** as coletas do dia formam um lote que acompanha o ovo até o romaneio.
 - **Granja:** produção diária, postura por lote, mortalidade e abate, peso semanal, vacinas, saída de ovos e checklist.
 - **Beneficiamento:** conferência que só fecha com 100% dos ovos, baixa automática das embalagens e controle de estoque mínimo.
 - **Pedidos e romaneio:** escolha dos lotes, validade automática (postura + 30 dias), impressão e baixa no estoque.
 - **Painel e alertas:** pendências do dia, tarefas e o "caminho do ovo" em números.
 - **Relatórios** com gráficos, impressão e registro de alterações (quem fez o quê e quando).
-- **App instalável (PWA):** funciona no celular e no tablet e abre mesmo sem internet.
+- **App instalável (PWA):** funciona no tablet, no celular e no computador e abre mesmo sem internet.
 - **Tema claro e escuro**, layout responsivo e busca de endereço pelo CEP (ViaCEP).
 
 ## Como testar
@@ -57,7 +57,7 @@ Abra o `index.html` no navegador, ou acesse pelo GitHub Pages, e **toque em um d
 |---|---|---|
 | `admin` | Administração | Tudo: pedidos, romaneio, cadastros, relatórios, alertas e tarefas |
 | `granja` | Granja e Beneficiamento | Conferência dos ovos, peso, saída e beneficiamento |
-| `coleta` | Colaboradoras | Coleta, mortalidade e checklist (tela de celular) |
+| `coleta` | Colaboradoras | Coleta, mortalidade e checklist (tela de tablet) |
 
 Os dados ficam só no navegador (`localStorage`). Nada é enviado para servidor nenhum.
 
@@ -90,9 +90,9 @@ O sistema tem **4 jeitos de começar**, para mostrar desde a implantação do ze
 
 ## Telas
 
-| Entrada | Área das colaboradoras (celular) |
+| Entrada | Área das colaboradoras (tablet) |
 |---|---|
-| ![Tela de entrada](docs/telas/entrada.jpg) | ![Área das colaboradoras](docs/telas/colaboradoras-celular.jpg) |
+| ![Tela de entrada](docs/telas/entrada.jpg) | ![Área das colaboradoras](docs/telas/colaboradoras-tablet.jpg) |
 
 | Produção diária | Pedidos | Relatórios |
 |---|---|---|
@@ -110,7 +110,7 @@ O sistema tem **4 jeitos de começar**, para mostrar desde a implantação do ze
 ```
 ├── index.html              → entrada (login)
 ├── sistema.html            → sistema da gestão
-├── colaboradora.html       → área das colaboradoras (celular)
+├── colaboradora.html       → área das colaboradoras (tablet)
 ├── manifest.webmanifest    → app instalável (PWA)
 ├── sw.js                   → funciona sem internet
 ├── css/style.css           → tema claro e escuro, layout e componentes
