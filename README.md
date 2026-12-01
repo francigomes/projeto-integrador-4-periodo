@@ -59,8 +59,34 @@ Abra o `index.html` no navegador, ou acesse pelo GitHub Pages, e **toque em um d
 | `granja` | Granja e Beneficiamento | Conferência dos ovos, peso, saída e beneficiamento |
 | `coleta` | Colaboradoras | Coleta, mortalidade e checklist (tela de celular) |
 
-Como `admin`, o botão **Demonstração · recomeçar** permite começar do zero, só com os cadastros, ou com **1 semana** ou **1 mês** de dados gerados automaticamente.
 Os dados ficam só no navegador (`localStorage`). Nada é enviado para servidor nenhum.
+
+## Opções de demonstração
+
+O sistema tem **4 jeitos de começar**, para mostrar desde a implantação do zero até a granja já funcionando há um mês:
+
+| Opção | O que vem | Bom para mostrar |
+|---|---|---|
+| **Zerada** | Só os 3 logins, sem nenhum cadastro | Como é implantar o sistema do zero |
+| **Só os cadastros** *(começo padrão)* | 24 lotes de aves, linhagens, 4 produtos e 5 clientes, sem nenhum lançamento | Fazer o fluxo completo à mão: coleta → conferência → beneficiamento → pedido → romaneio |
+| **1 semana de demonstração** | Cadastros + 7 dias de coletas, conferências, beneficiamento, pedidos e checklists | O dia a dia, com painel e alertas já preenchidos |
+| **1 mês de demonstração** | Cadastros + 30 dias de tudo isso | Gráficos, relatórios e indicadores com bastante histórico |
+
+### Onde trocar
+
+1. Entre com o login **`admin`**.
+2. No topo da tela, clique no selo **Demonstração · recomeçar**.
+3. Escolha uma das 4 opções e confirme.
+
+![Janela para recomeçar a demonstração](docs/telas/recomecar.jpg)
+
+### Como funciona
+
+- Ao escolher uma opção, **tudo o que foi lançado até então é apagado** e os dados são gerados de novo. As senhas voltam para `demo123` e o sistema volta para a tela de entrada.
+- Os lançamentos de exemplo são criados por um gerador (`js/demo-dados.js`) com **datas que terminam no dia de hoje**. Assim a demonstração sempre parece atual, não importa quando for aberta.
+- O dia de hoje fica **pela metade de propósito**: algumas coletas ainda sem conferir, checklists pendentes, um lote com peso atrasado e um alerta urgente. Isso faz o painel e os alertas mostrarem como o sistema avisa o que falta fazer.
+- Tudo fica guardado **só no navegador de quem está testando**. Cada pessoa tem a sua própria demonstração, e o que uma faz não aparece para a outra. Para começar de novo, basta usar o **Demonstração · recomeçar**.
+- Na primeira vez que o sistema é aberto em um navegador, ele começa em **Só os cadastros**.
 
 ## Telas
 
