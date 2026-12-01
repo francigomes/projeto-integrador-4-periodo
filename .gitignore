@@ -1,0 +1,24 @@
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Dependências e pacotes gerados
+node_modules/
+dist/
+*.zip
+
+# Configuração do clasp (IDs reais do Apps Script e credenciais)
+.clasp.json
+.clasprc.json
+
+# Segredos e configurações locais (nunca versionar)
+.env
+.env.*
+*.local.js
+js/config.local.js
+online-urls.json
+credentials*.json
