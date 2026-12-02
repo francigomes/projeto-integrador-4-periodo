@@ -26,7 +26,7 @@ Desenvolver um **ERP web** simples de usar, que centralize em um só lugar todas
 
 ## Equipe e divisão do trabalho
 
-O projeto foi construído em conjunto por **três grupos**, cada um responsável por uma parte do sistema:
+O projeto foi construído em conjunto por **seis grupos** da turma (A a F). Abaixo estão as partes principais e os grupos responsáveis por elas:
 
 | Parte | Responsáveis |
 |---|---|
@@ -34,6 +34,8 @@ O projeto foi construído em conjunto por **três grupos**, cada um responsável
 | **Granja:** lotes, produção diária, postura, peso, vacinas e saída de ovos | Grupo A |
 | **Integração com o Google Sheets:** a planilha como banco de dados, ligada pelo Google Apps Script (a ideia original do projeto) | Grupos A e C |
 | **Design, demais módulos e integração geral:** identidade visual e interface, **ideia e criação do dashboard (painel) e dos alertas**, beneficiamento, pedidos e romaneio, relatórios e cadastros, além de **juntar as partes dos grupos em um único sistema** | Grupo C (grupo da Franciele) |
+
+Os grupos D, E e F também participaram do desenvolvimento, contribuindo com outras partes do sistema.
 
 > Nesta versão de demonstração, os dados ficam no navegador para que qualquer pessoa possa testar sem precisar de uma conta Google. Na versão original, as informações eram gravadas em uma planilha do Google Sheets.
 
